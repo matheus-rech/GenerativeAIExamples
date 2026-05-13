@@ -1,8 +1,8 @@
-langchain==0.3.7
-langgraph==0.2.50
+langchain==0.3.30
+langgraph==1.0.10rc1
 langchain-community==0.3.7
 langchain_nvidia_ai_endpoints==0.3.5
-gradio==4.43.0
+gradio==6.7.0
 nvidia-riva-client==2.14.0
 pydantic==2.8.2
 fastapi==0.112.1
@@ -12,6 +12,6 @@ pydantic_core==2.20.1
 tavily-python==0.4.0
 pandas==2.2.2
 fhirclient==4.2.0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pycountry==23.12.11
 bleach==6.1.0
